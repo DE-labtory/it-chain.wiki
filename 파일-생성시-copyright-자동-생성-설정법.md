@@ -4,13 +4,14 @@ File을 만들 때마다 copyright 주석을 복사해서 붙여넣기는 꽤나
 > MacOS GoLand 기준 설명입니다.
 
 ## Setting
-![preferences](/doc/images/wiki/copyright-preferences.png)
 
 1. GoLand 왼쪽 상단 위 메뉴에서 `GoLand` - `Preferences`로 이동합니다.
 
-![template](/doc/images/wiki/copyright-template.png)
+<img src="https://github.com/it-chain/engine/blob/develop/doc/images/wiki/copyright-preferences.png" height=200px></img>
 
 2. 왼쪽 네비게이션 바에서 `Editor` - `File and Code Templates` 메뉴로 이동합니다.
+
+<img src="https://github.com/it-chain/engine/blob/develop/doc/images/wiki/copyright-template.png"></img>
 3. `Files`탭의 `Go File`을 클릭합니다.
 4. 기본 설정으로 `package ${GO_PACKAGE_NAME}`이 적혀있습니다. 이 앞에 copyright 주석을 추가하고 `OK`버튼을 클릭합니다.
 
