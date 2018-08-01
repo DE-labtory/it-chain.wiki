@@ -32,3 +32,6 @@ File을 만들 때마다 copyright 주석을 복사해서 붙여넣기는 꽤나
  * limitations under the License.
  */
 ```
+
+## Author
+[@hihiboss](https://github.com/hihiboss)
