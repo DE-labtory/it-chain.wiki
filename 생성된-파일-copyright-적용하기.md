@@ -3,7 +3,7 @@
 ## Setting
 1. GoLand 왼쪽 상단 위 메뉴에서 `GoLand` - `Preferences`로 이동합니다.
 
-<img src="https://github.com/it-chain/engine/blob/develop/doc/images/wiki/copyright-preference.png"></img>
+<img src="https://github.com/it-chain/engine/blob/develop/doc/images/wiki/copyright-preferences.png"></img>
 
 2. 왼쪽 메뉴에서 `Editor` - `Copyright` - `Copyright Profiles` 메뉴로 이동합니다. `+(Add)`를 클릭합니다.
 
