@@ -1,4 +1,3 @@
-# Windows Support
 
 From [tesseract](https://github.com/it-chain/tesseract) v0.3.0, it-chain support windows! 👍 
 (even for who are not use docker natvely!!)
